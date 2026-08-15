@@ -57,6 +57,7 @@ Resources and platforms for understanding users, markets, and product opportunit
 - [Maze](https://maze.co/) — User research and product discovery platform.
 - [UserTesting](https://www.usertesting.com/) — User experience testing and feedback platform.
 - [Hotjar](https://www.hotjar.com/) — User behavior analytics and feedback tools.
+- [IdeaHunter](https://ideahunter.today/) — AI research for startup ideas, market evidence, and MVP scope.
 - [Lookback](https://lookback.io/) — User research and interview platform.
 
 ## Analytics & Product Intelligence
